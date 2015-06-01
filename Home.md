@@ -3,7 +3,7 @@
 ##Histórico de Mudanças do projeto.
 
 
-20150514 - de88ead
+### 20150514 - alteracao layout
 
 https://github.com/barbaralluz/TG/commit/edec3a578ed
 
