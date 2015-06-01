@@ -1,5 +1,6 @@
 
  - [[Home|Pagina Inicial]]
- - [[Memórias-Reuniões-de-Projeto| Memo de Reuniões ]]
+ - [memorias-reunioes] Pagina
 
+ - [memorias-reunioes]:(Memórias-Reuniões-de-Projeto) página com memórias de reuniões
 
