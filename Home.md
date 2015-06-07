@@ -1,6 +1,6 @@
 # Página Inicial
 
-## Histórico de Mudanças do projeto.
+## Histórico de Mudanças do Projeto
 
 ### 20150514 - Alteração de layout  [[Commit|https://github.com/barbaralluz/TG/commit/edec3a578ed]] 
 Realizada alterações de CSS para <...>.  
