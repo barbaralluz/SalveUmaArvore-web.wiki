@@ -4,7 +4,7 @@
 
 ### 20150514 - Alteração de layout
 
-[[Commit|(https://github.com/barbaralluz/TG/commit/edec3a578ed)]] 
+[[Commit|https://github.com/barbaralluz/TG/commit/edec3a578ed]] 
 
 [Commit](<https://github.com/barbaralluz/TG/commit/edec3a578ed>)
 
