@@ -7,7 +7,7 @@
 https://github.com/barbaralluz/TG/commit/edec3a578ed
 commit de88ead
 
-Realizada alterações de CSS para <...>.
-Essas alterações foram necessárias por causa <disso, disso e disso>.
-Referem-se a reunião realizada na ZNC ... etc
+Realizada alterações de CSS para <...>.  
+Essas alterações foram necessárias por causa <disso, disso e disso>.  
+Referem-se a reunião realizada na ZNC ... etc.  
 
