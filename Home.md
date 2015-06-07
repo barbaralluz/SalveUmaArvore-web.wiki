@@ -1,13 +1,13 @@
-#Página Inicial
+# Página Inicial
 
-##Histórico de Mudanças do projeto.
+## Histórico de Mudanças do projeto.
 
-
-### 20150514 - alteracao layout
+### 20150514 - Alteração de layout
 
 https://github.com/barbaralluz/TG/commit/edec3a578ed
+commit de88ead
 
-ALterações de CSS para asfasdf
-Essas alteraçOes foram necessárias por causa disso, disso e disso.
-referen-se a reunião na zc  etc lakjdf
+Realizada alterações de CSS para <...>.
+Essas alterações foram necessárias por causa <disso, disso e disso>.
+Referem-se a reunião realizada na ZNC ... etc
 
