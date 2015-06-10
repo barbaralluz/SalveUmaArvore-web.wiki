@@ -2,15 +2,22 @@
 
 ## Histórico de Mudanças do Projeto
 
+### 20150610 - Melhoria do código do formulário de cadastro de Árvores [[Commit|https://github.com/barbaralluz/TG/commit/1c68636]] 
+* Alteradas funções, deletadas linhas repetidas e adicionados comentários para melhor entendimento do código da página.  
+* Deletado formulário "tree_form_nominatim.html" que estava sendo utilizado para testes (não é mais necessário, pois mecanismo de busca do nominatim está integrado a página de cadastro de Árvores.  
+* [[Issue #4| https://github.com/barbaralluz/TG/issues/4]] criada e fechada.  
+
+---  
+
 ### 20150608 - Add "Tab" para escolha de mecanismo de busca de endereço (Google e Nominatim) [[Commit|https://github.com/barbaralluz/TG/commit/d071c75e6f75276689b02e62e97163b5b10e565a]] 
-Add elemento "Tab" com bootstrap (tabbable-panel) onde usuário pode escolher qual mecanismo de busca que preferir - Google ou Nominatim.
-Referem-se a reunião na ZNC (20150601).  
-[[Issue #3| https://github.com/barbaralluz/TG/issues/3]] criada e fechada.  
+* Add elemento "Tab" com bootstrap (tabbable-panel) onde usuário pode escolher qual mecanismo de busca que preferir - Google ou Nominatim.  
+*Referem-se a reunião na ZNC (20150601).  
+*[[Issue #3| https://github.com/barbaralluz/TG/issues/3]] criada e fechada.  
  
 ---  
   
 ### 20150514 - Alteração de layout (Exemplo)  [[Commit|https://github.com/barbaralluz/TG/commit/edec3a578ed]] 
-Realizada alterações de CSS para <...>.  
-Essas alterações foram necessárias por causa disso, disso e disso.  
-Referem-se a reunião realizada na ZNC ... etc.  
+* Realizada alterações de CSS para <...>.  
+* Essas alterações foram necessárias por causa disso, disso e disso.  
+* Referem-se a reunião realizada na ZNC ... etc.  
 
