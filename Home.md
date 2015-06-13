@@ -2,6 +2,13 @@
 
 ## Histórico de Mudanças do Projeto
 
+### 20150612 - Melhoria dos templates [[Commit|https://github.com/barbaralluz/TG/commit/3774fc7]] 
+* Template da página control_panel colocada como base para as outras páginas quando usuário está logado.  
+* Removido html repetido (e confuso) das páginas.  
+* [[Issue #8| https://github.com/barbaralluz/TG/issues/8]] criada e fechada.  
+
+---  
+
 ### 20150610 - Melhoria do código do formulário de cadastro de Árvores [[Commit|https://github.com/barbaralluz/TG/commit/1c68636]] 
 * Alteradas funções, deletadas linhas repetidas e adicionados comentários para melhor entendimento do código da página.  
 * Deletado formulário "tree_form_nominatim.html" que estava sendo utilizado para testes (não é mais necessário, pois mecanismo de busca do nominatim está integrado a página de cadastro de Árvores.  
