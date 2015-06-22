@@ -11,7 +11,43 @@ Conteúdo
  - conclusões 2.
  - conclusões 3.
 
----  
+---
+###20150622 - Reunião na ZNC
+1. Criadas issues e labels para melhorias e prioridades no desenvolvimento do sistema:
+  * [[Issue #9| https://github.com/barbaralluz/TG/issues/9]]  
+  Apresentar menos informações na lista de árvores, possibilitando o usuário ver uma maior numero de linhas na tela.
+
+  * [[Issue #10| https://github.com/barbaralluz/TG/issues/10]]  
+  Apresentar alguns filtros de pesquisa "prontos". Ex: o usuário poderá visualizar
+ com poucos cliques:
+    1. Minhas Árvores;
+    1. Árvores Próximas;
+    1. Todas as Árvores.  
+  
+  * [[Issue #11| https://github.com/barbaralluz/TG/issues/11]]  
+  Os endereços devem ser perisistidos no banco, indicando a cidade através do código do IBGE. Código ünico para cada um dos 5535 do país, otimizando o uso do SGDB e garantindo integridade do banco de dados.
+
+  * [[Issue #12| https://github.com/barbaralluz/TG/issues/12]]  
+  Melhoria no form de cadastro de árvore (está muito grande) - dividi-lo em duas colunas.
+
+  * [[Issue #13| https://github.com/barbaralluz/TG/issues/13]]    
+  Contabilizar árvores no total e por status (condição), espécie, ...
+    - Preparar uma base de teste.
+    - template com mapa e gráficos dessa pesquisa.
+
+  * [[Issue #14| https://github.com/barbaralluz/TG/issues/14]]  
+  Verificar a disponibilidade da base de POLIGONOS do IBGE quanto a subdivisão de um município (bairros).
+
+  * [[Issue #15| https://github.com/barbaralluz/TG/issues/15]] 
+  Adicionar a documentação, situações encontradas ao desenvolver o projeto, como: Formato do endereço, se tem ou não um padrão e qual é - Porque isso é importante, a importância do endereço para a aplicação, a importância da indentificação da árvore (maior qtde de dados possível), usabilidade - o problema de obter dados "crowd source", e toda a problemática de uma app web.
+
+2. Sugerido nome para o sistema: salveumaarvore.com.br
+
+### Reunião com o Arakaki
+- Adicionar no segundo capítulo, o que está sendo tratado na [[issue #15| https://github.com/barbaralluz/TG/issues/15]]
+- Terceiro capítulo: Ferramentas que estão sendo utilizadas, requisitos do sistema, mostrar arquitetura do projeto. 
+
+---
 
 ###20150601 - Reunião na ZNC  
 1. Foi falado de disponibilizar a visualização de todas as árvores para todos os usuários, porém usuário só pode editar as suas árvores. Mas outros usuários podem adicionar comentários. Exemplos:  
