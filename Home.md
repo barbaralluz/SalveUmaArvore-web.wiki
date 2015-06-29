@@ -2,6 +2,29 @@
 
 ## Histórico de Mudanças do Projeto
 
+### 20150629 - Melhoria busca de endereço, layout, gráficos [[Commit|https://github.com/barbaralluz/TG/commit/ac454f0]] 
+* Alterado "Me localize" - Para localizar usuário ao acessar a página de cadastro;
+* Começada alteração de layout para uma de mais fácil acesso:
+  - Retirado menu lateral - uma menor será colocada posteriormente se necessário;
+  - Adicionado items no menu (acima) principal.
+
+* Alterado mecanismo de busca de endereço:
+  - Google:
+    - Usuário informa endereço, e se não encontrado aparecerá "Você quis dizer: " com opções;
+    - Se mesmo assim não encontrar endereço, mostrará mensagem na tela orientando a como informar o endereço para realizar nova busca novamente;
+    - Usuário precisa selecionar na lista de encontrados, o endereço.
+
+  - Nominatim:
+    - Mostra "carregando ..." enquanto realiza busca;
+
+* Criados gráficos de barras que totalizam árvores por cidade e estado (realizada pesquisa e não foi encontrado dados censitários de bairro) - Com chart.js;
+* Criado logo "Salve uma Árvore";
+* Instalado app municipios e dados de estados e municipios no bd (falta implementar no formulário de cadastro de árvore);
+* Ponto de Referencia alterado para charfield ao invés de textfield (não há necessidade de um campo maior);
+* [[Issue #16| https://github.com/barbaralluz/TG/issues/16]] criada e fechada. 
+
+---
+
 ### 20150612 - Melhoria dos templates [[Commit|https://github.com/barbaralluz/TG/commit/3774fc7]] 
 * Template da página control_panel colocada como base para as outras páginas quando usuário está logado.  
 * Removido html repetido (e confuso) das páginas.  
