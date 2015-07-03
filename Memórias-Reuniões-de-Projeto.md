@@ -12,6 +12,17 @@ Conteúdo
  - conclusões 3.
 
 ---
+### 20150629 - Reunião na ZNC
+
+* Fazer mecanismo de filtro na lista.
+* Atualizar wiki com as atualizações, idéias e testes realizados;
+* Não esquecer de adicionar na documentação, o motivo de utilizar as ferramentas.
+* Pesquisar como foi desenvolvido o aplicativo mobile do "OpenTreeMap";
+* Estudar uma maneira de desenvolver a aplicação mobile - Dar uma olhada no TG do Marcelo (mapa_cidadão);
+* Pesquisar: AJAX, Generator, JSON ...
+
+---
+
 ###20150622 - Reunião na ZNC
 1. Criadas issues e labels para melhorias e prioridades no desenvolvimento do sistema:
   * [[Issue #9| https://github.com/barbaralluz/TG/issues/9]]  
