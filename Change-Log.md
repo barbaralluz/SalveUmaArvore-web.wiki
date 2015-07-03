@@ -1,3 +1,36 @@
 ## Change Log do Projeto
 
-> Página destinada a documentação do andamento do Projeto.
+> Página destinada a documentação e anotações do andamento do Projeto.
+
+---
+
+## Semana de 29/06/2015 a 03/07/2015
+
+#### 20150629 - Algumas alterações:
+  1. Iniciada alteração da lista de árvores com os filtros.
+  1. Alterado títulos (LISTA, ADD e MEU PERFIL) no menu;
+  1. Alterado título do template base, retirado footer e img de background das páginas. - _**Layout será alterado novamente no final do projeto, por enquanto está sendo focado funcionalidades da aplicação**_
+
+- Adicionar nos mapas:
+  - No mapa dar um "share location" e mostrar as árvores e disponibilizar botão para dar um "share location" no momento que o usuário quiser;
+
+- Analisado código e requirements do Mapa Cidadão (TG do Marcelo):
+  - No mapa cidadão está sendo utilizado o [Django User Agents](https://www.djangopackages.com/packages/p/django-user_agents/) (Um pacote Django que permite a fácil identificação de navegador, sistema operacional e dispositivo de informação do visitante, incluindo se o visitante usa um telefone celular, tablet ou um dispositivo capaz de toque).
+  - Dar uma lida melhor nos outros existentes(https://www.djangopackages.com/grids/g/mobile/).
+
+* _**Estudando AJAX e Django**_
+
+* Análise da versão mobile do "OpenTreeMap"
+  1. Existe a versão iOS e [Android](https://github.com/OpenTreeMap/otm-android) (desenvolvido com Android Studio - Java);
+
+  2. Os dados são "puxados" também por json.
+
+- Para add [comentários](https://www.djangopackages.com/grids/g/commenting/)
+
+---
+
+## Semana de 27/06/2015 a 31/06/2015
+
+- Criado logo para o projeto: Salve uma Árvore - aumentar interesse dos usuários pela aplicação;
+
+- Realizado teste de layout com dois usuários e verificado que é necessário realizar atualizações posteriores (principalmente diminuir o numero de passos necessários para cadastrar uma árvore, de preferência já logar e aparecer opção para cadastrar; - _**SERÁ REALIZADO POSTERIORMENTE, PRIMEIRAMENTE ESTÁ SENDO MELHORADAS AS FUNCIONALIDADES DO SISTEMA E CRIAÇÃO DA VERSÃO MOBILE;**_
