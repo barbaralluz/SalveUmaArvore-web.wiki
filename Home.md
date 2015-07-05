@@ -2,6 +2,16 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150705 - Adicionado filtro em listagem de mapas, adicionado botão de localização em mapas [[Commit|https://github.com/barbaralluz/TG/commit/944750a]] 
+* 20150629 - Iniciada alteração da lista de árvores com os filtros.
+- Alterado títulos (LISTA, ADD e MEU PERFIL) no menu;
+- Alterado   título do template base, retirado footer e img de background das páginas.  
+- Adicionado minhas árvores;
+- Mecanismo de pesquisa em listagem;
+* [[Issue #10| https://github.com/barbaralluz/TG/issues/10]] fechada.
+
+---
+
 ### 20150629 - Melhoria busca de endereço, layout, gráficos [[Commit|https://github.com/barbaralluz/TG/commit/ac454f0]] 
 * Alterado "Me localize" - Para localizar usuário ao acessar a página de cadastro;
 * Começada alteração de layout para uma de mais fácil acesso:
