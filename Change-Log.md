@@ -11,7 +11,7 @@
   1. Alterado títulos (LISTA, ADD e MEU PERFIL) no menu;
   1. Alterado título do template base, retirado footer e img de background das páginas. - _**Layout será alterado novamente no final do projeto, por enquanto está sendo focado funcionalidades da aplicação**_
 
-- Adicionar nos mapas:
+- Adicionado nos mapas:
   - No mapa dar um "share location" e mostrar as árvores e disponibilizar botão para dar um "share location" no momento que o usuário quiser;
 
 - Analisado código e requirements do Mapa Cidadão (TG do Marcelo):
