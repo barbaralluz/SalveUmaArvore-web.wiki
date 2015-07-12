@@ -4,6 +4,17 @@
 
 ---
 
+## Semana de 06/07/2015 a 12/07/2015
+
+- Municipio e Estado estão sendo puxados do banco de dados - utilizado django-municipios;
+- Busca de endereços somente no Brasil.
+- Começado a utilizar o Django User Agents com a página inicial e lista - _**de preferencia criar templates responsivos**_;
+- Adicionados botões para editar e excluir árvore - Em "Minhas Árvores";
+
+OBS: Para a versão mobile está sendo utilizado o django user agents, pois traz informações do dispositivo do usuário, diferente do django mobile (alterações somente dos templates)
+
+---
+
 ## Semana de 29/06/2015 a 03/07/2015
 
 #### 20150629 - Algumas alterações:
