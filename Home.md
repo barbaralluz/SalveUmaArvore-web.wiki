@@ -2,6 +2,16 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150711 - Municipios e estados sendo puxados do bd, utilização do django user agents para versão mobile [[Commit|https://github.com/barbaralluz/TG/commit/56ad00c]] 
+- Municipio e Estado estão sendo puxados do banco de dados - utilizado django-municipios;
+- Busca de endereços somente no Brasil.
+- Começado a utilizar o Django User Agents com a página inicial e lista - de preferencia criar templates responsivos;
+- Adicionados botões para editar e excluir árvore - Em "Minhas Árvores";
+* [[Issue #11| https://github.com/barbaralluz/TG/issues/11]] fechada.
+* [[Issue #5| https://github.com/barbaralluz/TG/issues/5]] - visualização de todas as árvores em mapa fechada.
+
+---
+
 ###20150705 - Adicionado filtro em listagem de mapas, adicionado botão de localização em mapas [[Commit|https://github.com/barbaralluz/TG/commit/944750a]] 
 * 20150629 - Iniciada alteração da lista de árvores com os filtros.
 - Alterado títulos (LISTA, ADD e MEU PERFIL) no menu;
