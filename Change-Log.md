@@ -4,6 +4,25 @@
 
 ---
 
+## Semana de 13/07/2015 a 19/07/2015
+
+- Adicionado botão de login com facebook(teste com dois usuários - ok)
+- Arrumado geolocation do cadastro de árvores, alguns lugares não apareciam dados de estado e cidade;
+- Criada página de detalhes da árvore (pode ser acessada pela lista de árvores ou pelo mapa);
+
+* Observação: Foi verificado erros no cadastro de árvore, ao realizar teste em lugares diferentes:
+  - Alguns locais não aparecia estado e cidade;
+  - Depois de cadastrada a árvore, ao abrir página para editar dados, localização no mapa estava errada;
+  - CÓDIGO ALTERADO, NOVOS TESTES REALIZADOS - OK
+
+- Adicionado app threadedcomments para que possam ser adicionados comentários as árvores. - Arrumar somente para que somente usuários logados possam add comentários.
+
+### DOCUMENTAÇÃO
+
+Arrumar arquivo .doc e enviar para o Arakaki. 
+
+---
+
 ## Semana de 06/07/2015 a 12/07/2015
 
 - Municipio e Estado estão sendo puxados do banco de dados - utilizado django-municipios;
