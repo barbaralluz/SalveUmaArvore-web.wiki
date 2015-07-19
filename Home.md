@@ -2,6 +2,15 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150719 - Arrumado cadastro de árvores, criada página de detalhes com comentários [[Commit|https://github.com/barbaralluz/TG/commit/157d2ac]] 
+- Adicionado botão de login com facebook(teste com dois usuários - ok)
+- Arrumado geolocation do cadastro de árvores, alguns lugares não apareciam dados de estado e cidade;
+- Criada página de detalhes da árvore (pode ser acessada pela lista de árvores ou pelo mapa);
+- Adicionado app threadedcomments para que possam ser adicionados comentários as árvores.
+* [[Issue #17| https://github.com/barbaralluz/TG/issues/17]] fechada.
+
+---
+
 ###20150711 - Municipios e estados sendo puxados do bd, utilização do django user agents para versão mobile [[Commit|https://github.com/barbaralluz/TG/commit/56ad00c]] 
 - Municipio e Estado estão sendo puxados do banco de dados - utilizado django-municipios;
 - Busca de endereços somente no Brasil.
