@@ -2,6 +2,15 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150802 - Alterado mecanismo para comentários, adicionada informações e mapas a página de detalhes e exclusão, dados por cidade e estado (mobile) [[Commit|https://github.com/barbaralluz/TG/commit/40c9dee]] 
+- Alterado comentários com django-fluent-comments (ajax);
+- Adicionada informações e mapa a página de detalhes;
+- Adicionado mapa a página de deletar árvore;
+- Adicionado dados de quantidade de árvores por estado e cidade (versão mobile);
+* [[Issue #7| https://github.com/barbaralluz/TG/issues/7]] fechada.
+
+---
+
 ###20150719 - Arrumado cadastro de árvores, criada página de detalhes com comentários [[Commit|https://github.com/barbaralluz/TG/commit/157d2ac]] 
 - Adicionado botão de login com facebook(teste com dois usuários - ok)
 - Arrumado geolocation do cadastro de árvores, alguns lugares não apareciam dados de estado e cidade;
