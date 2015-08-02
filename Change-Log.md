@@ -4,6 +4,19 @@
 
 ---
 
+## Semana de 20/07/2015 a 02/08/2015
+
+- Alterado comentários com django-fluent-comments (ajax);
+- Adicionada informações e mapa a página de detalhes;
+- Adicionado mapa a página de deletar árvore;
+- Adicionado dados de quantidade de árvores por estado e cidade (versão mobile);
+
+### DOCUMENTAÇÃO
+
+- Arrumado arquivo .doc e adicionado tópicos ao segundo capítulo;
+
+---
+
 ## Semana de 13/07/2015 a 19/07/2015
 
 - Adicionado botão de login com facebook(teste com dois usuários - ok)
