@@ -2,6 +2,14 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150809 - Alterado gráfico com estatísticas, dados de endereço, arrumando tree_form_mob [[Commit|https://github.com/barbaralluz/TG/commit/a2637b8]] 
+- Estatísticas com os totais e porcentagem- Pie Chart;
+- Arrumado apresentação de dados de endereço (detalhes e lista);
+- Começado a arrumar tree_form para versão mob;
+* [[Issue #18| https://github.com/barbaralluz/TG/issues/18]] criada e fechada.
+
+---
+
 ###20150802 - Alterado mecanismo para comentários, adicionada informações e mapas a página de detalhes e exclusão, dados por cidade e estado (mobile) [[Commit|https://github.com/barbaralluz/TG/commit/40c9dee]] 
 - Alterado comentários com django-fluent-comments (ajax);
 - Adicionada informações e mapa a página de detalhes;
