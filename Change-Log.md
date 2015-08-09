@@ -4,6 +4,17 @@
 
 ---
 
+## Semana de 03/08/2015 a 09/08/2015
+
+- Estatísticas com os totais e porcentagem - Pie Chart;
+- Arrumado apresentação de dados de endereço (detalhes e lista);
+- Pesquisado campos para cadastro da árvore - quais campos manter e add (add depois ao doc.).
+- Começado a arrumar tree_form para versão mob;
+- Pesquisada maneira de delimitar onde usuário pode clicar no mapa(somente no país);
+- e como deletar comentário com ajax;
+
+---
+
 ## Semana de 20/07/2015 a 02/08/2015
 
 - Alterado comentários com django-fluent-comments (ajax);
