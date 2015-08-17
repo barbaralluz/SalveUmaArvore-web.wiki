@@ -12,6 +12,12 @@ Conteúdo
  - conclusões 3.
 
 ---
+### 20150812 - Reunião com Arakaki
+
+* Apresentado projeto como está;
+* Possibilidade de criar app (Android);
+
+---
 ### 20150629 - Reunião na ZNC
 
 * Fazer mecanismo de filtro na lista.
