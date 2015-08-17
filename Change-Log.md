@@ -4,6 +4,16 @@
 
 ---
 
+## Semana de 10/08/2015 a 16/08/2015
+
+- Alterado cadastro de árvore para os campos pesquisados de acordo com a literatura e adicionado a documentação;
+- Pesquisa sobre django-select2: para cadastro de espécies e busca no cadastro de árvore (ainda nao implementado);
+- Adicionado ao capítulo 2: Gestão da Arborização Urbana;
+- Alterado mapa, detalhes e ícones das árvores;
+- Possibilidade de criar app (Android Studio);
+
+---
+
 ## Semana de 03/08/2015 a 09/08/2015
 
 - Estatísticas com os totais e porcentagem - Pie Chart;
