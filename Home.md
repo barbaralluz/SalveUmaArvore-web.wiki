@@ -2,6 +2,14 @@
 
 ## Histórico de Mudanças do Projeto
 
+###20150816 - Alterado tree_form [[Commit|https://github.com/barbaralluz/TG/commit/1efb35b]] 
+- Alterado cadastro de árvore para os campos pesquisados de acordo com a literatura e adicionado a documentação;
+- Alterado mapa, detalhes e ícones das árvores por condição de árvores;
+* [[Issue #12| https://github.com/barbaralluz/TG/issues/12]] fechada.
+* [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] aberta - erro com estatísticas.
+
+---
+
 ###20150809 - Alterado gráfico com estatísticas, dados de endereço, arrumando tree_form_mob [[Commit|https://github.com/barbaralluz/TG/commit/a2637b8]] 
 - Estatísticas com os totais e porcentagem- Pie Chart;
 - Arrumado apresentação de dados de endereço (detalhes e lista);
