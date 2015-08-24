@@ -11,8 +11,8 @@
 - Arrumada página de busca de árvores;
 - Adicionadas estatísticas  por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
 - Adicionados novos dados a páginas de detalhes;
-- [[Issue #20| https://github.com/barbaralluz/TG/issues/20]]Consertado erro da página de cadastro (municipio e estado);
-- Fechada [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] -Consertado erro das estatísticas;
+- [[Issue #20| https://github.com/barbaralluz/TG/issues/20]] - Consertado erro da página de cadastro (municipio e estado);
+- Fechada [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] - Consertado erro das estatísticas;
 - Fechada [[Issue #13| https://github.com/barbaralluz/TG/issues/13]] - relacionada a construção das estatísticas;
 - Fechada [[Issue #9| https://github.com/barbaralluz/TG/issues/9]] - lista de árvores já foi arrumada (busca e minhas árvores);
 
