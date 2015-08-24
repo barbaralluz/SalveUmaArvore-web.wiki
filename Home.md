@@ -4,7 +4,7 @@
 
 ---
 
-###20150823 - [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
+###20150823 - Adicionado filtro ao mapa, páginas de login e registro, página de busca, estatísticas e versão mobile das mesmas [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
 
 - Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
 - Alterada página de login e registro - mais simples (para as duas versões);
