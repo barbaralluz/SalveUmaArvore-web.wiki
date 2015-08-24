@@ -4,6 +4,27 @@
 
 ---
 
+## Semana de 16/08/2015 a 23/08/2015
+
+- Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
+- Alterada página de login e registro - mais simples (para as duas versões);
+- Arrumada página de busca de árvores;
+- Adicionadas estatísticas  por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
+- Adicionados novos dados a páginas de detalhes;
+- [[Issue #20| https://github.com/barbaralluz/TG/issues/20]] - Consertado erro da página de cadastro (municipio e estado);
+- Fechada [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] - Consertado erro das estatísticas;
+- Fechada [[Issue #13| https://github.com/barbaralluz/TG/issues/13]] - relacionada a construção das estatísticas;
+- Fechada [[Issue #9| https://github.com/barbaralluz/TG/issues/9]] - lista de árvores já foi arrumada (busca e minhas árvores);
+
+* Para a versão mobile:
+  - Falta somente arrumar página de cadastro e detalhes;
+  - Funções Ok na versão mobile : Mapa, Cadastro da Árvore, Estatísticas, Minhas Árvores;
+
+* Versão App
+  - Dados no Android Studio (Geoson) - iniciado testes;
+
+---
+
 ## Semana de 10/08/2015 a 16/08/2015
 
 - Alterado cadastro de árvore para os campos pesquisados de acordo com a literatura e adicionado a documentação;
