@@ -4,7 +4,7 @@
 
 ---
 
-###20150823 - Adicionado filtro ao mapa, páginas de login e registro, página de busca, estatísticas e versão mobile das mesmas [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
+###20150823 - Adicionado filtro ao mapa, alteradas páginas de login e registro, página de busca, estatísticas, issues #9, #13, #19, #20 fechadas [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
 
 - Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
 - Alterada página de login e registro - mais simples (para as duas versões);
@@ -15,10 +15,6 @@
 - Fechada [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] -Consertado erro das estatísticas;
 - Fechada [[Issue #13| https://github.com/barbaralluz/TG/issues/13]] - relacionada a construção das estatísticas;
 - Fechada [[Issue #9| https://github.com/barbaralluz/TG/issues/9]] - lista de árvores já foi arrumada (busca e minhas árvores);
-
-* Para a versão mobile:
-  - Falta somente arrumar página de cadastro e detalhes;
-  - Funções Ok na versão mobile : Mapa, Cadastro da Árvore, Estatísticas, Minhas Árvores;
 
 ---
 
