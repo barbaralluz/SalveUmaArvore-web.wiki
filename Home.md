@@ -2,6 +2,26 @@
 
 ## Histórico de Mudanças do Projeto
 
+---
+
+###20150823 - [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
+
+- Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
+- Alterada página de login e registro - mais simples (para as duas versões);
+- Arrumada página de busca de árvores;
+- Adicionadas estatísticas  por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
+- Adicionados novos dados a páginas de detalhes;
+- [[Issue #20| https://github.com/barbaralluz/TG/issues/20]]Consertado erro da página de cadastro (municipio e estado);
+- Fechada [[Issue #19| https://github.com/barbaralluz/TG/issues/19]] -Consertado erro das estatísticas;
+- Fechada [[Issue #13| https://github.com/barbaralluz/TG/issues/13]] - relacionada a construção das estatísticas;
+- Fechada [[Issue #9| https://github.com/barbaralluz/TG/issues/9]] - lista de árvores já foi arrumada (busca e minhas árvores);
+
+* Para a versão mobile:
+  - Falta somente arrumar página de cadastro e detalhes;
+  - Funções Ok na versão mobile : Mapa, Cadastro da Árvore, Estatísticas, Minhas Árvores;
+
+---
+
 ###20150816 - Alterado tree_form [[Commit|https://github.com/barbaralluz/TG/commit/1efb35b]] 
 - Alterado cadastro de árvore para os campos pesquisados de acordo com a literatura e adicionado a documentação;
 - Alterado mapa, detalhes e ícones das árvores por condição de árvores;
