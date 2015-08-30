@@ -4,6 +4,20 @@
 
 ---
 
+## Semana de 24/08/2015 a 30/08/2015
+
+- Alteradas views de estatísticas, detalhes, form e busca de árvores para versão mobile - utilizado collapse;
+- Adicionadas escalas nas páginas de detalhes;
+- Arrumado modal de busca do google (fechar modal ao clicar em endereço);
+- Views para mobile = tablet;
+- Feito cronograma;
+- Criado app teste kivy;
+
+- Escrita
+  - Criados rascunhos (+ info das ferramentas, dados crowdsourcing, endereços do brasil) para add a documentação;
+
+---
+
 ## Semana de 16/08/2015 a 23/08/2015
 
 - Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
