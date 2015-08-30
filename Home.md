@@ -4,6 +4,16 @@
 
 ---
 
+### 20150830 - Alteradas views estatísticas, detalhes, form e busca para versões tablet e mobile; add escalas dos mapas na pag de detalhes, arrumado modal busca de endereço do google [[Commit|https://github.com/barbaralluz/TG/commit/0809ae6]]
+
+- Alteradas views de estatísticas, detalhes, form e busca de árvores para versão mobile - utilizado collapse;
+- Adicionadas escalas nas páginas de detalhes;
+- Arrumado modal de busca do google (fechar modal ao clicar em endereço);
+- Views para mobile = tablet;
+- Fechada [[Issue #21| https://github.com/barbaralluz/TG/issues/21]]
+
+---
+
 ###20150823 - Adicionado filtro ao mapa, alteradas páginas de login e registro, página de busca, estatísticas, issues #9, #13, #19, #20 fechadas [[Commit|https://github.com/barbaralluz/TG/commit/c0b4ece]]
 
 - Adicionado filtro ao mapa - possibilidade de pesquisar árvores por condição, necessidade de manutenção, presença de rede elétrica, condição das raízes;
