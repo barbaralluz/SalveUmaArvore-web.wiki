@@ -12,6 +12,22 @@ Conteúdo
  - conclusões 3.
 
 ---
+### 20150824 - Reunião na ZNC
+
+- Aplicativo Mobile: Dar uma olhada no Kivy;
+- Documentação: Ir tela a tela para adicionar informações a documentação;
+  - Utilizar markdown para a documentação;
+
+
+### 20150828 - Reunião com Arakaki
+
+- Fazer cronograma para controle de entregas e data de prévia e apresentação;
+- Pode ser adicionado na parte de trabalhos futuros ou já add ao projeto:
+  - Sistema de votos e vetos para o usuário (se dados da árvore são verdadeiros ou falsos);
+  - Validação através da foto (ao cadastrar árvore é necessário cadastrar uma foto);
+
+
+---
 ### 20150812 - Reunião com Arakaki
 
 * Apresentado projeto como está;
