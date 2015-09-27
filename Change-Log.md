@@ -4,6 +4,64 @@
 
 ---
 
+## Semanas de 31/08/2015 a 27/09/2015
+
+### Semana de 22/09/2015 a 27/09/2015
+  - Adicionado Session Management;
+  - Testes:
+    - Carregar dados json ao app;
+    - Upload de foto e arquivo json (utilizando api do dropbox - teste);
+    - Carregar dados json do dropbox para o app;
+    - Adicionado projeto ao Github: [SalveUmaArvore-Android](https://github.com/barbaralluz/SalveUmaArvore-Android)
+
+### Semana de 13/09/2015 a 21/09/2015
+   - Adicionado ao projeto Salve Uma Árvore (Android Studio):
+     - Tela Splash;
+     - Tela de Login com Facebook, Google e usuários já cadastrados no sistema web;
+     - Tela com Mapa (Localizando posição do usuário pelo gps);
+     - Cadastro da Árvore com foto;
+     - Sistema gera o bd sqlite, porém também gera json das árvores cadastradas;
+
+### Semana de 06/09/2015 a 13/09/2015
+
+   - Continuada criação de projetos teste:
+     - Tela splash (inicial);
+     - Login com Facebook;
+     - Login com Google;
+     - Teste com Google Maps;
+     - Teste com OSMDroid;
+
+   - Pesquisa:
+     - Carregar dados json da web para app;
+
+### Semana de 31/08/2015 a 06/09/2015
+  - Pesquisadas outras alternativas de desenvolvimento de app:
+    - Phonegap X Apache Cordova X Android Studio
+      - Vantagens:
+        - Desenvolvimento em HTML5;
+        - Multiplataforma;
+      - Desvantagens:
+        - Pouca documentação;
+        - E de como utilizar mapas no mesmo;
+
+    - Iniciado desenvolvimento com Android Studio:
+      - Devido prévio conhecimento;
+      - Farta documentação e tutoriais;
+      - Trabalho com mapas (até mesmo offline - utiliza somente o gps);
+
+    - Criados projetos teste:
+      - Cadastro de usuário e login;
+
+      - Criado app que cadastra árvore, com dados locais, sqlite;
+      - Pesquisado sobre como utilizar mapas (Google Maps e pesquisadas alternativas):
+        - Encontrado OSMDroid - Utiliza o openstreetmap e funciona offline, é possível gerar o mapa de uma região através do Mobile Atlas Creator e disponibilizar dentro do app;
+
+      - Pesquisado como gerar Json dos dados;
+
+      - Documentação:
+        - 3º capítulo
+          - Requisitos;
+
 ## Semana de 24/08/2015 a 30/08/2015
 
 - Alteradas views de estatísticas, detalhes, form e busca de árvores para versão mobile - utilizado collapse;
