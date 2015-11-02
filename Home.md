@@ -4,6 +4,15 @@
 
 ---
 
+### 20151102 - Utilizado Django Rest Framework para comunicação com app Android, arrumado erro geocoding no Cadastro de Árvore, alterado texto de Condição de Raízes no model [[Commit|https://github.com/barbaralluz/TG/commit/90da335]]
+
+- Adicionado código a View, criado Serializers;
+- Consertado erro com geocoding google;
+- Mudança no texto de Condição de Raízes no Model;
+- Fechada [[Issue #22| https://github.com/barbaralluz/TG/issues/22]]
+
+---
+
 ### 20150830 - Alteradas views estatísticas, detalhes, form e busca para versões tablet e mobile; add escalas dos mapas na pag de detalhes, arrumado modal busca de endereço do google [[Commit|https://github.com/barbaralluz/TG/commit/0809ae6]]
 
 - Alteradas views de estatísticas, detalhes, form e busca de árvores para versão mobile - utilizado collapse;
