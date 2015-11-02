@@ -3,6 +3,43 @@
 > Página destinada a documentação e anotações do andamento do Projeto.
 
 ---
+## Semanas de 28/09/2015 a 02/11/2015
+
+### Semana de 25/10/2015 a 02/11/2015
+
+- Realizada tentativa de deploy com Heroku (porém não aceita criar bd com extensão postgis na versão gratuita);
+- Verificado erro geocoding google (valor do bairro) - Ok;
+- Cadastradas árvores;
+
+- ### Reunião com Arakaki 29/10/2015
+  - Alterar na documentação:
+    - Introdução está faltando uma referencia (sobre PDAU - notícia);
+    - Sobre as ferramentas, não é necessário falar sobre elas, somente criar texto com o motivo de as estar utilizando;
+    - Adicionar requisitos da versão do aplicativo Android;
+    - Adicionar diagrama de classes, estrutura do projeto para cadastrar, diagrama de sequencia;
+
+### Semana de 19/10/2015 a 25/10/2015
+
+- Alteração de ícones ao carregar árvores;
+- Alterado valores de condição de raíz para apresentar informações mais completas ao visualizar árvore;
+
+### Semana de 12/10/2015 a 18/10/2015
+
+- Envio de imagem no cadastro com Django Rest Framework - String base64;
+
+### Semana de 05/10/2015 a 11/10/2015
+
+- Criado serializers: Tree e User;
+- Carregar árvores para aplicativo;
+- Alterado Django Rest Framework para realizar login - Retorna informações do usuário para criar sessão no app;
+- Login de usuário já cadastrado no sistema web;
+
+### Semana de 28/09/2015 a 04/10/2015
+
+  - Estudando como passar informações do Android para o Django (App para Web): REST
+    - Django Rest Framework
+      - Authenticação;
+      - Objetos json;
 
 ## Semanas de 31/08/2015 a 27/09/2015
 
