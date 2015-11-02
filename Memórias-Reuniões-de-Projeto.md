@@ -12,6 +12,14 @@ Conteúdo
  - conclusões 3.
 
 ---
+### 20151029 - Reunião com Arakaki
+
+  - Alterar na documentação:
+    - Introdução está faltando uma referencia (sobre PDAU - notícia);
+    - Sobre as ferramentas, não é necessário falar sobre elas, somente criar texto com o motivo de as estar utilizando;
+    - Adicionar requisitos da versão do aplicativo Android;
+    - Adicionar diagrama de classes, estrutura do projeto para cadastrar, diagrama de sequencia;
+
 ### 20150824 - Reunião na ZNC
 
 - Aplicativo Mobile: Dar uma olhada no Kivy;
