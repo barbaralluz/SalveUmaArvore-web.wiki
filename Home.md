@@ -2,6 +2,11 @@
 
 ## Histórico de Mudanças do Projeto
 
+### 20151103 - Alterado width e heigh das imagens nas listas dos usuário e busca [[Commit|https://github.com/barbaralluz/TG/commit/3d524e1]]
+
+- Imagens estavam muito grande, alterado width e heigh das imagens nas listas de usuário e busca - versão mobile;
+- Fechada [[Issue #23| https://github.com/barbaralluz/TG/issues/23]]
+
 ---
 
 ### 20151102 - Utilizado Django Rest Framework para comunicação com app Android, arrumado erro geocoding no Cadastro de Árvore, alterado texto de Condição de Raízes no model [[Commit|https://github.com/barbaralluz/TG/commit/90da335]]
