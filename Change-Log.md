@@ -2,7 +2,56 @@
 
 > Página destinada a documentação e anotações do andamento do Projeto.
 
+## Semanas de 02/11/2015 a 18/12/2015
+
+### Semana de 13/12/2015 a 18/12/2015
+
+- 18/12 - Apresentação a Banca
+- Commit de alterações do aplicativo
+- 15/12 - Prévia
+
+### Semana de 07/12/2015 a 13/12/2015
+
+- Apresentada escrita finalizada;
+- 10/12 - Entregue documentação;
+
+### Semana de 30/11/2015 a 06/12/2015
+
+- Reunião com Arakaki:
+  - Arrumar conclusão;
+
+- Finalizado e arrumado capítulo 4, conclusão, resumo;
+
+### Semana de 23/11/2015 a 29/11/2015
+
+- Reunião com Arakaki
+  - Arrumar capítulo 3, 4 e conclusão;
+
+- Iniciada alteração da parte escrita:
+  - Passada apresentação da ferramenta para capítulo 3;
+  - Em testes e resultados: criada tabela de comparações, cadastro de árvores como testes e apresentação de algumas funcionalidades;
+  - Retirado texto que fala de introdução na conclusão;
+
+### Semana de 16/11/2015 a 22/11/2015
+
+- Resolvido erro da foto;
+- Criada tela de detalhes do aplicativo (com visualização de foto)
+- Arrumadas classes do aplicativo
+- Finalizado capítulo 4 (testes e resultado) e conclusão - escrita;
+
+### Semana de 09/11/2015 a 15/11/2015
+
+- Continuada configuração para o deploy;
+- Deploy realizado;
+- Cadastro e testes com aplicativo e site;
+- Erro ao enviar foto com aplicativo - com foto muito grande;
+
+### Semana de 03/11/2015 a 08/11/2015
+
+- Iniciada configuração para deploy;
+
 ---
+
 ## Semanas de 28/09/2015 a 02/11/2015
 
 ### Semana de 25/10/2015 a 02/11/2015
